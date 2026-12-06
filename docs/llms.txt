@@ -17,6 +17,7 @@ The MCP backend every Open Logix tool runs on. Requests are self-contained: they
 
 - [Tool API](https://www.openlogix.org/logix-engine/tool-api/): every tool, its inputs and results, recipes for frontend developers, and how to write testbenches
 - [Default project model](https://www.openlogix.org/logix-engine/tool-api/#default-project-model): for a project that has no model of its own
+- [Debugging with an AI agent](https://www.openlogix.org/logix-engine/debugging-with-ai/): watching and driving a design's nets while it runs on the board, what to look at first, and when to ask the person
 - [Command line](https://www.openlogix.org/logix-engine/command-line/): launching the engine, its options and diagnostic settings
 - [Custom boards](https://www.openlogix.org/logix-engine/custom-boards/): adding a board that isn't one of the supported boards, a file in a custom boards folder sent as custom_boards_folder
 - [Tutorial](https://www.openlogix.org/logix-engine/tutorial/): installing the engine and connecting it to an AI agent, such as Google Antigravity or Claude Code
