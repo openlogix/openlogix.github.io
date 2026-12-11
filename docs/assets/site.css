@@ -286,6 +286,18 @@ h3.group span { font-size: 14px; font-weight: 600; letter-spacing: 0; text-trans
 .gallery .shot { box-shadow: 0 12px 32px rgba(15,23,42,.10); }
 .gallery figcaption { margin-top: 12px; color: var(--muted); font-size: 15px; }
 .gallery figcaption strong { color: var(--ink); }
+/* Highlights: one capability per row, a large screenshot and a short text, alternating sides */
+.showcase { display: grid; gap: 88px; margin-top: 16px; }
+.highlight { display: grid; grid-template-columns: 1fr 1.7fr; gap: 48px; align-items: center; margin: 0; }
+.highlight:nth-child(even) { grid-template-columns: 1.7fr 1fr; }
+.highlight:nth-child(even) .text { order: 2; }
+.highlight .num {
+  display: block; margin: 0 0 10px; font-size: 15px; font-weight: 800; letter-spacing: .08em;
+  background: linear-gradient(135deg, var(--brand), var(--brand2)); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.highlight h3 { margin: 0 0 12px; font-size: 26px; letter-spacing: -.01em; }
+.highlight p { margin: 0; color: var(--muted); font-size: 17px; }
+.highlight .shot { box-shadow: 0 18px 44px rgba(15,23,42,.14); }
 .platforms { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
 .platforms li {
   display: flex; gap: 16px; align-items: center; flex-wrap: wrap;
@@ -315,6 +327,9 @@ h3.group span { font-size: 14px; font-weight: 600; letter-spacing: 0; text-trans
   .lineup > a, .lineup > span { width: 72px; }
   .apps, .principles { grid-template-columns: repeat(2, 1fr); }
   .gallery { grid-template-columns: 1fr; }
+  .highlight, .highlight:nth-child(even) { grid-template-columns: 1fr; gap: 20px; }
+  .highlight:nth-child(even) .text { order: 0; }
+  .showcase { gap: 56px; }
   .gallery figure:last-child:nth-child(odd) { width: auto; }
   .hero-icon { width: 160px; height: 160px; justify-self: start; }
   .flow, .free .wrap { grid-template-columns: 1fr; }
