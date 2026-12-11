@@ -292,9 +292,10 @@ h3.group span { font-size: 14px; font-weight: 600; letter-spacing: 0; text-trans
 .highlight:nth-child(even) { grid-template-columns: 1.7fr 1fr; }
 .highlight:nth-child(even) .text { order: 2; }
 .highlight .num {
-  display: block; margin: 0 0 10px; font-size: 15px; font-weight: 800; letter-spacing: .08em;
+  display: inline-block; margin: 0 0 10px; font-size: 15px; font-weight: 800; letter-spacing: .08em;
   background: linear-gradient(135deg, var(--brand), var(--brand2)); -webkit-background-clip: text; background-clip: text; color: transparent;
 }
+.highlight .new { display: inline-block; margin-left: 10px; padding: 2px 9px; border-radius: 999px; background: var(--brand); color: #fff; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; vertical-align: 2px; }
 .highlight h3 { margin: 0 0 12px; font-size: 26px; letter-spacing: -.01em; }
 .highlight p { margin: 0; color: var(--muted); font-size: 17px; }
 .highlight .shot { box-shadow: 0 18px 44px rgba(15,23,42,.14); }

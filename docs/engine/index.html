@@ -8,7 +8,7 @@
 <meta property="og:title" content="Logix Engine">
 <meta property="og:description" content="One open engine to build and test FPGA designs and program boards. Free and open source.">
 <link rel="icon" href="../brand/engine.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/site.css?v=9">
+<link rel="stylesheet" href="../assets/site.css?v=10">
 </head>
 <body id="top" class="product-page" style="--product: #8b5cf6; --product2: #4338ca">
 
@@ -20,7 +20,7 @@
       <a class="crumb" href="#top"><img src="../brand/engine.svg" alt="">Logix Engine</a>
     </div>
     <nav>
-      <a href="#features">Features</a>
+      <a href="#highlights">Highlights</a>
       <a href="#family">Ecosystem</a>
       <a href="#download">Download</a>
       <a href="https://www.openlogix.org/logix-engine/">Docs</a>
@@ -69,7 +69,7 @@
           <img src="../brand/engine.svg" alt="">
           <h3>Logix Engine</h3>
           <p style="margin-bottom:12px">Does the work over MCP.</p>
-          <div class="chips"><span class="chip">Build</span><span class="chip">Test</span><span class="chip">Simulate</span><span class="chip">Verify</span><span class="chip">Program</span></div>
+          <div class="chips"><span class="chip">Build</span><span class="chip">Test</span><span class="chip">Simulate</span><span class="chip">Verify</span><span class="chip">Program</span><span class="chip">Debug</span></div>
         </div>
         <div class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
         <div class="step">
@@ -86,17 +86,43 @@
     </div>
   </section>
 
-  <section id="features">
+  <section id="highlights">
     <div class="wrap">
-      <h2>Everything an FPGA tool needs.</h2>
-      <p class="sub">Logix Engine handles the toolchain, so the tools on top of it can stay simple.</p>
-      <div class="principles">
-        <div class="principle"><h3>Build</h3><p>Synthesis and place-and-route, from your Verilog to a bitstream.</p></div>
-        <div class="principle"><h3>Test and simulate</h3><p>Run testbenches and simulations, with results tools can show.</p></div>
-        <div class="principle"><h3>Verify</h3><p>Check designs for mistakes before they reach the board.</p></div>
-        <div class="principle"><h3>Program</h3><p>Put the design on the board over USB: one of the <a href="https://www.openlogix.org/logix-catalog/boards/">supported boards</a>, or <a href="https://www.openlogix.org/logix-engine/custom-boards/">your own</a>.</p></div>
-        <div class="principle"><h3>MCP-compatible</h3><p>Off-the-shelf AI assistants can use it directly, with no other software.</p></div>
-        <div class="principle"><h3>Self-contained</h3><p>The engine downloads the open source FPGA tools it needs and runs them. Nothing to install separately.</p></div>
+      <h2>What Logix Engine does well.</h2>
+      <p class="sub">Logix Engine at work, one capability at a time. The <a href="https://www.openlogix.org/logix-engine/tutorial/">tutorial</a> walks through it with an AI assistant.</p>
+      <div class="showcase">
+        <figure class="highlight">
+          <div class="text"><span class="num">01</span><h3>Easy to install, keeps itself up to date</h3><p>Ask your AI assistant to install it: it downloads one program and connects it to itself. The engine downloads the FPGA tools into its own folder, and gets newer ones and new boards when asked. <a href="https://www.openlogix.org/logix-engine/tutorial/">Tutorial</a>.</p></div>
+          <img class="shot" src="install.png" width="1000" height="350" alt="Illustration: an AI assistant installs Logix Engine and connects it to itself" loading="lazy">
+        </figure>
+        <figure class="highlight">
+          <div class="text"><span class="num">02</span><h3>The supported boards, built in</h3><p>Over 80 boards, described once, with their FPGA and what their pins are wired to. Use one of the <a href="https://www.openlogix.org/logix-catalog/boards/">supported boards</a>, or <a href="https://www.openlogix.org/logix-engine/custom-boards/">add your own</a>.</p></div>
+          <img class="shot" src="boards.png" width="1100" height="640" alt="The supported boards page: 81 boards with FPGAs from 7 families" loading="lazy">
+        </figure>
+        <figure class="highlight">
+          <div class="text"><span class="num">03</span><h3>Design with your AI assistant</h3><p>Your AI assistant gets everything it needs at every stage, from the board's pins to writing, testing, building and programming, and a ready project layout. Just say what you want.</p></div>
+          <img class="shot" src="ai-agent.png" width="1000" height="615" alt="An illustration of an AI assistant writing a blink design, then testing, building and programming the board through Logix Engine" loading="lazy">
+        </figure>
+        <figure class="highlight">
+          <div class="text"><span class="num">04</span><h3>See your design</h3><p>Ask for a diagram and it opens in a window of its own, drawn from your Verilog.</p></div>
+          <img class="shot" src="https://www.openlogix.org/logix-engine/images/diagram.png" width="1000" height="640" alt="A design diagram in the Logix Diagrams window" loading="lazy">
+        </figure>
+        <figure class="highlight">
+          <div class="text"><span class="num">05</span><h3>Simulate and see the waveforms</h3><p>Run a testbench, no board needed, and the waveforms open for you to explore.</p></div>
+          <img class="shot" src="https://www.openlogix.org/logix-engine/images/waveforms.png" width="1100" height="470" alt="Simulation waveforms in the Logix Waveforms window" loading="lazy">
+        </figure>
+        <figure class="highlight">
+          <div class="text"><span class="num">06</span><span class="new">New</span><h3>Debug on the board</h3><p>Watch and drive your design's signals while it runs on the board, with no change to the design. Your AI assistant names the signals and opens a live panel for you.</p></div>
+          <img class="shot" src="debug-panel.png" width="1000" height="512" alt="The live debug panel: a signal to drive and four watched signals charted over the last 30 seconds" loading="lazy">
+        </figure>
+        <figure class="highlight">
+          <div class="text"><span class="num">07</span><span class="new">New</span><h3>Hardware in the loop</h3><p>Your AI assistant checks a design in simulation and on the board itself: it reads the signals as the design runs, finds what the testbench missed, and fixes and checks again on both. <a href="https://www.openlogix.org/logix-engine/debugging-with-ai/">Debugging with an AI agent</a>.</p></div>
+          <img class="shot" src="hil.png" width="1000" height="660" alt="An illustration of an AI assistant that finds a bouncing switch on the board with the debugger, adds the bounce to its testbench, fixes the design and checks it again on the board" loading="lazy">
+        </figure>
+        <figure class="highlight">
+          <div class="text"><span class="num">08</span><span class="new">New</span><h3>Or from a script</h3><p>The same steps from a <a href="https://www.openlogix.org/logix-engine/scripting/">short Python script</a>: build, program the board, read and drive signals.</p></div>
+          <img class="shot" src="debug-script.png" width="1135" height="480" alt="A Python script building a design, programming the board and reading its signals through Logix Engine" loading="lazy">
+        </figure>
       </div>
     </div>
   </section>
@@ -125,7 +151,7 @@
     </div>
   </section>
 
-  <section id="family" class="alt">
+  <section id="family">
     <div class="wrap">
       <h2>Part of Open Logix.</h2>
       <p class="sub">Every Open Logix tool runs on the same FPGA engine, so you can design the way you like.</p>
