@@ -9,7 +9,7 @@
 <meta property="og:description" content="The Arduino experience, for FPGAs. Free and open source.">
 <meta property="og:image" content="https://www.openlogix.org/logix-ide/images/main.png">
 <link rel="icon" href="../brand/ide.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/site.css?v=9">
+<link rel="stylesheet" href="../assets/site.css?v=10">
 </head>
 <body id="top" class="product-page" style="--product: #10b981; --product2: #0f766e">
 
@@ -21,7 +21,6 @@
       <a class="crumb" href="#top"><img src="../brand/ide.svg" alt="">Logix IDE</a>
     </div>
     <nav>
-      <a href="#features">Features</a>
       <a href="#highlights">Highlights</a>
       <a href="#download">Download</a>
       <a href="https://www.openlogix.org/logix-ide/">Docs</a>
@@ -54,44 +53,63 @@
     </div>
   </div>
 
-  <section id="how" class="alt">
+  <section id="highlights" class="alt">
     <div class="wrap">
-      <h2>Three steps from code to hardware.</h2>
-      <p class="sub">If you've used the Arduino IDE, you already know how it works. No command line and no setup.</p>
-
-      <div class="flow">
-        <div class="step">
-          <svg class="board" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="s1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10B981"/><stop offset="1" stop-color="#0F766E"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#s1)"/><path d="M22 18l-8 14 8 14M42 18l8 14-8 14M35 16l-6 32" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <h3>Write</h3>
-          <p>Describe your circuit in Verilog. Mistakes are underlined as you type.</p>
-        </div>
-        <div class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
-        <div class="step">
-          <svg class="board" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="s2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10B981"/><stop offset="1" stop-color="#0F766E"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#s2)"/><path d="M18 33l9 9 19-20" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <h3>Verify</h3>
-          <p>Check and build the design, and see how much of the FPGA it uses.</p>
-        </div>
-        <div class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
-        <div class="step">
-          <svg class="board" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="s3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10B981"/><stop offset="1" stop-color="#0F766E"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#s3)"/><path d="M15 32h32M36 21l11 11-11 11" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <h3>Upload</h3>
-          <p>Put it on your board with one click, and watch it run.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="features">
-    <div class="wrap">
-      <h2>Everything you need to start. Nothing in your way.</h2>
-      <p class="sub">A small set of obvious actions, made for beginners and pleasant for everyone.</p>
-      <div class="principles">
-        <div class="principle"><h3>Examples for 80+ boards</h3><p>Ready-to-run examples, from a blinking LED onwards. Pick your board and go.</p></div>
-        <div class="principle"><h3>Knows your board</h3><p>Shows when your board is plugged in, and what's on it: its FPGA, clocks, LEDs and pins. Use one of the <a href="https://www.openlogix.org/logix-catalog/boards/">supported boards</a>, or <a href="https://www.openlogix.org/logix-ide/custom-boards/">add your own</a>.</p></div>
-        <div class="principle"><h3>Clear errors</h3><p>Problems are marked on the line, with links from the output straight to the code.</p></div>
-        <div class="principle"><h3>Testbenches and simulation</h3><p>Run tests and look at the signals over time, no board needed.</p></div>
-        <div class="principle"><h3>See your design</h3><p>A diagram of your modules and signals, one click away.</p></div>
-        <div class="principle"><h3>Serial Monitor</h3><p>See what your design prints over the board's USB serial port, and type back, as in the Arduino IDE.</p></div>
+      <h2>What Logix IDE does well.</h2>
+      <p class="sub">Logix IDE, one capability at a time. The <a href="https://www.openlogix.org/logix-ide/tour/">tour</a> walks through the window.</p>
+      <div class="showcase">
+        <figure class="highlight">
+          <div class="text"><span class="num">01</span><h3>Easy to install, keeps itself up to date</h3><p>Install one app: it downloads the FPGA tools it needs and keeps them up to date, and tells you when a newer Logix IDE is out. <a href="https://www.openlogix.org/logix-ide/installing/">Installing Logix IDE</a>.</p></div>
+          <img class="shot" src="updates.png" width="1100" height="640" alt="Logix IDE after Check for Updates: the output says it updated a package, and a banner says a newer Logix IDE is available, with Download and Dismiss buttons" loading="lazy">
+        </figure>
+        <figure class="highlight">
+          <div class="text"><span class="num">02</span><h3>Examples for every board</h3><p>Over 120 ready-to-run examples for more than 80 boards. Open one and click Upload.</p></div>
+          <img class="shot" src="https://www.openlogix.org/logix-ide/images/examples.png" width="1100" height="640" alt="The Examples dialog, with examples listed by board" loading="lazy">
+        </figure>
+        <figure class="highlight">
+          <div class="text"><span class="num">03</span><h3>Code by hand, with an AI agent, or both</h3><p>Write the code yourself, let an AI agent such as Claude Code or Antigravity write it, or share the work. The agent's changes show up in Logix IDE as it makes them. <a href="https://www.openlogix.org/logix-ide/ai-agents/">Using an AI agent</a>.</p></div>
+          <img class="shot" src="ai-hybrid.png" width="1100" height="500" alt="An illustration: Logix IDE with a blinky design open, and next to it an AI assistant that added a testbench to the same project" loading="lazy">
+        </figure>
+        <figure class="highlight">
+          <div class="text"><span class="num">04</span><h3>The supported boards, explained</h3><p>See each board's FPGA and what its pins are wired to. Use one of the <a href="https://www.openlogix.org/logix-catalog/boards/">supported boards</a>, or <a href="https://www.openlogix.org/logix-ide/custom-boards/">add your own</a>.</p></div>
+          <img class="shot" src="https://www.openlogix.org/logix-ide/images/board-explorer.png" width="1100" height="640" alt="The Board Explorer showing the iCESugar v1.5: its FPGA, ways to program it, and its resources" loading="lazy">
+        </figure>
+        <figure class="highlight">
+          <div class="text"><span class="num">05</span><h3>Knows what's plugged in</h3><p>Plug in your board and Upload finds it. If it needs a driver, Upload offers to install it for you. One click puts your design on it.</p></div>
+          <img class="shot" src="https://www.openlogix.org/logix-ide/images/devices.png" width="1100" height="640" alt="The Connected Devices dialog, with a board matched to the one selected" loading="lazy">
+        </figure>
+        <figure class="highlight">
+          <div class="text"><span class="num">06</span><h3>Clear errors</h3><p>Mistakes are underlined as you type, and every problem in the output links straight to its line.</p></div>
+          <img class="shot" src="https://www.openlogix.org/logix-ide/images/error.png" width="1100" height="640" alt="A build error marked in the editor" loading="lazy">
+        </figure>
+        <figure class="highlight">
+          <div class="text"><span class="num">07</span><h3>Build report</h3><p>After each build, see how much of the FPGA your design uses and how fast its clock can run.</p></div>
+          <img class="shot" src="https://www.openlogix.org/logix-ide/images/board-utilization.png" width="1100" height="640" alt="The Board Utilization report: logic cells, I/O pins and the maximum clock speed" loading="lazy">
+        </figure>
+        <figure class="highlight">
+          <div class="text"><span class="num">08</span><h3>Testbenches</h3><p>Run your testbenches with one click and see which pass, no board needed.</p></div>
+          <img class="shot" src="https://www.openlogix.org/logix-ide/images/tests.png" width="1100" height="640" alt="Testbench results in the output" loading="lazy">
+        </figure>
+        <figure class="highlight">
+          <div class="text"><span class="num">09</span><h3>Waveforms</h3><p>See your design's signals over time, and find where a test failed.</p></div>
+          <img class="shot" src="https://www.openlogix.org/logix-ide/images/waveforms.png" width="1100" height="640" alt="A testbench's signals in the Waveforms window: the clock, the LEDs and the design's counter over time" loading="lazy">
+        </figure>
+        <figure class="highlight">
+          <div class="text"><span class="num">10</span><h3>Design diagrams</h3><p>A diagram of your modules and signals, one click away. Click a block to jump to its code.</p></div>
+          <img class="shot" src="https://www.openlogix.org/logix-ide/images/diagram.png" width="1100" height="640" alt="A diagram of the design" loading="lazy">
+        </figure>
+        <figure class="highlight">
+          <div class="text"><span class="num">11</span><span class="new">New</span><h3>Debug on the board, no code changes</h3><p>Pick the signals to watch and the inputs to drive. Your design stays as it is: Logix IDE's build adds the debugger by itself.</p></div>
+          <img class="shot" src="debug-nets.png" width="1100" height="640" alt="Choosing the nets to debug: the debugger's settings, a driven counter, and a watched net wired to a test point" loading="lazy">
+        </figure>
+        <figure class="highlight">
+          <div class="text"><span class="num">12</span><span class="new">New</span><h3>The Debugger window</h3><p>Watch your signals live as the design runs, and set its inputs from the computer.</p></div>
+          <img class="shot" src="debugger.png" width="1100" height="640" alt="The Debugger window: driven nets above, watched nets charted live below" loading="lazy">
+        </figure>
+        <figure class="highlight">
+          <div class="text"><span class="num">13</span><h3>Serial Monitor</h3><p>See what your design prints over the board's USB serial port, and type back, as in the Arduino IDE.</p></div>
+          <img class="shot" src="serial-monitor.png" width="1100" height="640" alt="The Serial Monitor talking to a board" loading="lazy">
+        </figure>
       </div>
     </div>
   </section>
@@ -116,59 +134,6 @@
           <li><div><strong>Yours to keep</strong><span>Both licenses are perpetual. Released code can't be taken back.</span></div></li>
         </ul>
         <p class="ask"><strong>Our only ask:</strong> if you ship your own version, give it your own name, not "Logix".</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="highlights" class="alt">
-    <div class="wrap">
-      <h2>What Logix IDE does well.</h2>
-      <p class="sub">Real screenshots of Logix IDE, one capability at a time. The <a href="https://www.openlogix.org/logix-ide/tour/">tour</a> walks through the window.</p>
-      <div class="showcase">
-        <figure class="highlight">
-          <div class="text"><span class="num">01</span><h3>Examples for every board</h3><p>Over 120 ready-to-run examples for more than 80 boards. Open one and click Upload.</p></div>
-          <img class="shot" src="https://www.openlogix.org/logix-ide/images/examples.png" width="1100" height="640" alt="The Examples dialog, with examples listed by board" loading="lazy">
-        </figure>
-        <figure class="highlight">
-          <div class="text"><span class="num">02</span><h3>The supported boards, explained</h3><p>See each board's FPGA and what its pins are wired to. Use one of the <a href="https://www.openlogix.org/logix-catalog/boards/">supported boards</a>, or <a href="https://www.openlogix.org/logix-ide/custom-boards/">add your own</a>.</p></div>
-          <img class="shot" src="https://www.openlogix.org/logix-ide/images/board-explorer.png" width="1100" height="640" alt="The Board Explorer showing the iCESugar v1.5: its FPGA, ways to program it, and its resources" loading="lazy">
-        </figure>
-        <figure class="highlight">
-          <div class="text"><span class="num">03</span><h3>Knows what's plugged in</h3><p>Plug in your board and Upload finds it. If it needs a driver, Upload offers to install it for you. One click puts your design on it.</p></div>
-          <img class="shot" src="https://www.openlogix.org/logix-ide/images/devices.png" width="1100" height="640" alt="The Connected Devices dialog, with a board matched to the one selected" loading="lazy">
-        </figure>
-        <figure class="highlight">
-          <div class="text"><span class="num">04</span><h3>Clear errors</h3><p>Mistakes are underlined as you type, and every problem in the output links straight to its line.</p></div>
-          <img class="shot" src="https://www.openlogix.org/logix-ide/images/error.png" width="1100" height="640" alt="A build error marked in the editor" loading="lazy">
-        </figure>
-        <figure class="highlight">
-          <div class="text"><span class="num">05</span><h3>Build report</h3><p>After each build, see how much of the FPGA your design uses and how fast its clock can run.</p></div>
-          <img class="shot" src="https://www.openlogix.org/logix-ide/images/board-utilization.png" width="1100" height="640" alt="The Board Utilization report: logic cells, I/O pins and the maximum clock speed" loading="lazy">
-        </figure>
-        <figure class="highlight">
-          <div class="text"><span class="num">06</span><h3>Testbenches</h3><p>Run your testbenches with one click and see which pass, no board needed.</p></div>
-          <img class="shot" src="https://www.openlogix.org/logix-ide/images/tests.png" width="1100" height="640" alt="Testbench results in the output" loading="lazy">
-        </figure>
-        <figure class="highlight">
-          <div class="text"><span class="num">07</span><h3>Waveforms</h3><p>See your design's signals over time, and find where a test failed.</p></div>
-          <img class="shot" src="https://www.openlogix.org/logix-ide/images/waveforms.png" width="1100" height="640" alt="A testbench's signals in the Waveforms window: the clock, the LEDs and the design's counter over time" loading="lazy">
-        </figure>
-        <figure class="highlight">
-          <div class="text"><span class="num">08</span><h3>Design diagrams</h3><p>A diagram of your modules and signals, one click away. Click a block to jump to its code.</p></div>
-          <img class="shot" src="https://www.openlogix.org/logix-ide/images/diagram.png" width="1100" height="640" alt="A diagram of the design" loading="lazy">
-        </figure>
-        <figure class="highlight">
-          <div class="text"><span class="num">09</span><h3>Debug on the board, no code changes</h3><p>Pick the signals to watch and the inputs to drive. Your design stays as it is: Logix IDE's build adds the debugger by itself.</p></div>
-          <img class="shot" src="debug-nets.png" width="1100" height="640" alt="Choosing the nets to debug: the debugger's settings, a driven counter, and a watched net wired to a test point" loading="lazy">
-        </figure>
-        <figure class="highlight">
-          <div class="text"><span class="num">10</span><h3>The Debugger window</h3><p>Watch your signals live as the design runs, and set its inputs from the computer.</p></div>
-          <img class="shot" src="debugger.png" width="1100" height="640" alt="The Debugger window: driven nets above, watched nets charted live below" loading="lazy">
-        </figure>
-        <figure class="highlight">
-          <div class="text"><span class="num">11</span><h3>Serial Monitor</h3><p>See what your design prints over the board's USB serial port, and type back, as in the Arduino IDE.</p></div>
-          <img class="shot" src="serial-monitor.png" width="1100" height="640" alt="The Serial Monitor talking to a board" loading="lazy">
-        </figure>
       </div>
     </div>
   </section>
