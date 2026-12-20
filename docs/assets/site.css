@@ -282,7 +282,8 @@ h3.group span { font-size: 14px; font-weight: 600; letter-spacing: 0; text-trans
 /* The hero's video (Logix IDE's overview): 16:9, dark until its poster loads, clear of the sticky header when linked as #video */
 .hero-video { max-width: 720px; scroll-margin-top: 88px; }
 video.shot { aspect-ratio: 16 / 9; background: #0b1f2a; }
-.video-full { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; font-weight: 600; color: var(--brand); text-decoration: none; }
+.video-links { display: flex; flex-wrap: wrap; gap: 8px 28px; margin-top: 14px; }
+.video-full { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; color: var(--brand); text-decoration: none; }
 .video-full:hover { text-decoration: underline; }
 .video-full svg { width: 16px; height: 16px; }
 .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; }
