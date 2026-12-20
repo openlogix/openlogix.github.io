@@ -9,7 +9,7 @@
 <meta property="og:description" content="FPGA design, made easy. Free and open source.">
 <meta property="og:image" content="https://www.openlogix.org/logix-ide/images/main.png">
 <link rel="icon" href="../brand/ide.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/site.css?v=12">
+<link rel="stylesheet" href="../assets/site.css?v=13">
 </head>
 <body id="top" class="product-page" style="--product: #10b981; --product2: #0f766e">
 
@@ -54,10 +54,20 @@
           <source src="logix-ide-overview.mp4" type="video/mp4">
           <a href="logix-ide-overview.mp4">Watch the Logix IDE overview video (MP4, 23 MB)</a>
         </video>
-        <a class="video-full" href="logix-ide-overview.mp4" onclick="return playFullScreen()">
-          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/></svg>
-          Watch full screen
-        </a>
+        <button class="video-sound" id="video-sound" type="button" hidden onclick="soundOn()">
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M2 6h2.5L8 3v10l-3.5-3H2z"/><path d="M10.5 5.5a3.5 3.5 0 010 5M12.3 3.7a6 6 0 010 8.6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          Turn on sound
+        </button>
+        <div class="video-links">
+          <a class="video-full" href="logix-ide-overview.mp4" onclick="return playFullScreen()">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/></svg>
+            Watch full screen
+          </a>
+          <a class="video-full" href="https://www.openlogix.org/ide/#video" onclick="return copyVideoLink(this)" title="Copy a link to this video">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6.5 9.5l3-3M7 4.5l1.2-1.2a2.6 2.6 0 013.6 3.6L10.6 8.1M9 11.5l-1.2 1.2a2.6 2.6 0 01-3.6-3.6L5.4 7.9"/></svg>
+            <span>Copy link</span>
+          </a>
+        </div>
       </div>
     </div>
   </div>
@@ -197,6 +207,38 @@
     const open = () => { v.pause(); location.href = 'logix-ide-overview.mp4'; };
     try { Promise.resolve(fs.call(v)).catch(open); } catch (e) { open(); return false; }
     v.play();
+    return false;
+  }
+  // A link to #video starts the video: with sound if the browser allows it, else muted with a "Turn on sound" button,
+  // which restarts it with sound (browsers block sound until the visitor clicks on the page)
+  function soundOn() {
+    const v = document.getElementById('video-player');
+    v.muted = false;
+    v.currentTime = 0;
+    v.play();
+    document.getElementById('video-sound').hidden = true;
+  }
+  function autostart() {
+    const v = document.getElementById('video-player');
+    const button = document.getElementById('video-sound');
+    v.addEventListener('volumechange', () => { if (!v.muted) button.hidden = true; });
+    v.addEventListener('ended', () => { button.hidden = true; });
+    v.play().catch(() => {
+      v.muted = true;
+      v.play().then(() => { button.hidden = false; }, () => {});
+    });
+  }
+  if (location.hash === '#video') autostart();
+  // "Copy link": copies the link to the video (this page, at the player); without the clipboard, shows it to copy
+  function copyVideoLink(a) {
+    const show = () => window.prompt('Link to the video:', a.href);
+    if (!navigator.clipboard) { show(); return false; }
+    navigator.clipboard.writeText(a.href).then(() => {
+      const label = a.querySelector('span');
+      label.textContent = 'Link copied';
+      clearTimeout(a.copiedTimer);
+      a.copiedTimer = setTimeout(() => { label.textContent = 'Copy link'; }, 2000);
+    }, show);
     return false;
   }
 </script>

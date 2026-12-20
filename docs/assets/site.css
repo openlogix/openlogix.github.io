@@ -280,9 +280,15 @@ h3.group span { font-size: 14px; font-weight: 600; letter-spacing: 0; text-trans
   background: #fff;
 }
 /* The hero's video (Logix IDE's overview): 16:9, dark until its poster loads, clear of the sticky header when linked as #video */
-.hero-video { max-width: 720px; scroll-margin-top: 88px; }
+.hero-video { position: relative; max-width: 720px; scroll-margin-top: 88px; }
+/* Over a video that a #video link started muted: one click turns the narration on */
+.video-sound { position: absolute; top: 16px; left: 16px; display: inline-flex; align-items: center; gap: 10px; padding: 12px 20px; border: 0; border-radius: 999px; background: linear-gradient(135deg, var(--brand), var(--brand2)); color: #fff; font: inherit; font-size: 17px; font-weight: 600; cursor: pointer; box-shadow: 0 8px 24px rgba(15,23,42,.35); }
+.video-sound:hover { filter: brightness(1.08); }
+.video-sound[hidden] { display: none; }
+.video-sound svg { width: 20px; height: 20px; }
 video.shot { aspect-ratio: 16 / 9; background: #0b1f2a; }
-.video-full { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; font-weight: 600; color: var(--brand); text-decoration: none; }
+.video-links { display: flex; flex-wrap: wrap; gap: 8px 28px; margin-top: 14px; }
+.video-full { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; color: var(--brand); text-decoration: none; }
 .video-full:hover { text-decoration: underline; }
 .video-full svg { width: 16px; height: 16px; }
 .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; }
