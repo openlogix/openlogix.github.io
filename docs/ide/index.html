@@ -9,7 +9,7 @@
 <meta property="og:description" content="FPGA design, made easy. Free and open source.">
 <meta property="og:image" content="https://www.openlogix.org/logix-ide/images/main.png">
 <link rel="icon" href="../brand/ide.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/site.css?v=11">
+<link rel="stylesheet" href="../assets/site.css?v=12">
 </head>
 <body id="top" class="product-page" style="--product: #10b981; --product2: #0f766e">
 
@@ -49,10 +49,16 @@
           </a>
         </div>
       </div>
-      <video id="video" class="shot" controls preload="metadata" playsinline poster="logix-ide-overview-poster.png" width="1100" height="619" aria-label="Logix IDE in under two minutes: a video tour, with narration">
-        <source src="logix-ide-overview.mp4" type="video/mp4">
-        <a href="logix-ide-overview.mp4">Watch the Logix IDE overview video (MP4, 23 MB)</a>
-      </video>
+      <div id="video" class="hero-video">
+        <video id="video-player" class="shot" controls preload="metadata" playsinline poster="logix-ide-overview-poster.png" width="1100" height="619" aria-label="Logix IDE in under two minutes: a video tour, with narration">
+          <source src="logix-ide-overview.mp4" type="video/mp4">
+          <a href="logix-ide-overview.mp4">Watch the Logix IDE overview video (MP4, 23 MB)</a>
+        </video>
+        <a class="video-full" href="logix-ide-overview.mp4" onclick="return playFullScreen()">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/></svg>
+          Watch full screen
+        </a>
+      </div>
     </div>
   </div>
 
@@ -182,5 +188,17 @@
   </div>
 </footer>
 
+<script>
+  // "Watch full screen": plays the hero video full screen; without JavaScript the link opens the MP4 itself
+  function playFullScreen() {
+    const v = document.getElementById('video-player');
+    const fs = v.requestFullscreen || v.webkitRequestFullscreen || v.webkitEnterFullscreen;
+    if (!fs) return true;
+    const open = () => { v.pause(); location.href = 'logix-ide-overview.mp4'; };
+    try { Promise.resolve(fs.call(v)).catch(open); } catch (e) { open(); return false; }
+    v.play();
+    return false;
+  }
+</script>
 </body>
 </html>
