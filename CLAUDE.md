@@ -226,7 +226,7 @@ Each product gets a short page at `www.openlogix.org/<short>/`, where `<short>` 
 
 ## Build / deploy
 
-There is no build step, package manager, linter, or test suite. If shared header/footer markup across many product pages gets hard to keep identical, GitHub Pages' built-in Jekyll (`_includes`, layouts) is the planned next step; until then the template above is the rule. Pushing to `main` deploys the site. To preview locally, run `./view.sh [port]` (default port 8000). It serves `docs/` with Python's built-in HTTP server and opens the browser.
+There is no build step, package manager, linter, or test suite. If shared header/footer markup across many product pages gets hard to keep identical, GitHub Pages' built-in Jekyll (`_includes`, layouts) is the planned next step; until then the template above is the rule. Pushing to `main` deploys the site. To preview locally, run `./view.sh [port]` (default port 8000). It serves `docs/` with `view_server.py` (Python's built-in HTTP server plus range requests, so videos can seek, as they can on GitHub Pages; the plain server can't) and opens the browser.
 
 ## License
 
