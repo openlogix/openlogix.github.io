@@ -4,7 +4,7 @@ set -euo pipefail
 
 port="${1:-8000}"
 url="http://localhost:${port}/"
-cd "$(dirname "$0")/docs"
+root="$(cd "$(dirname "$0")" && pwd)"
 
 # Open the browser once the server has had a moment to start.
 ( sleep 1
@@ -13,4 +13,5 @@ cd "$(dirname "$0")/docs"
   fi ) &
 
 echo "Serving docs/ at $url (Ctrl+C to stop)"
-exec python3 -m http.server "$port"
+# view_server.py: Python's static server, plus the range requests that let a video seek.
+exec python3 "$root/view_server.py" "$root/docs" "$port"
