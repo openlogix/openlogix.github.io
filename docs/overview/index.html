@@ -147,6 +147,8 @@
             <div><b>LED matrices</b><span>a pin per LED and color</span></div>
             <div><b>Buttons, switches</b><span>pins and active level</span></div>
             <div><b>UARTs</b><span>TX, RX, and RTS and CTS</span></div>
+            <div><b>SPI flash</b><span>CS, CLK, MOSI and MISO</span></div>
+            <div><b>USB ports</b><span>D+, D− and the pull-up</span></div>
             <div><b>PMODs</b><span>8 pins, in header order</span></div>
             <div><b>Headers</b><span>every position, in order</span></div>
             <div><b>Unclassified</b><span>other wired pins</span></div>
@@ -159,16 +161,16 @@
   <span class="s">"name"</span>: <span class="s">"iCESugar v1.5"</span>,
   <span class="s">"fpga_id"</span>: <span class="s">"ice40up5k-sg48"</span>,
   <span class="s">"resources"</span>: {
-    <span class="s">"sys_clk"</span>: {<span class="s">"type"</span>: <span class="s">"clock"</span>, <span class="s">"pin"</span>: <span class="s">"35"</span>, <span class="s">"mhz"</span>: 12},
+    <span class="s">"clk"</span>: {<span class="s">"type"</span>: <span class="s">"clock"</span>, <span class="s">"pin"</span>: <span class="s">"35"</span>, <span class="s">"mhz"</span>: 12},
     <span class="s">"rgb_led"</span>: {<span class="s">"type"</span>: <span class="s">"rgb_led"</span>, <span class="s">"active"</span>: <span class="s">"low"</span>,
-      <span class="s">"red"</span>: <span class="s">"40"</span>, <span class="s">"green"</span>: <span class="s">"41"</span>, <span class="s">"blue"</span>: <span class="s">"39"</span>},
-    <span class="c">… its switches, UART, PMODs and other pins …</span>
+      <span class="s">"red"</span>: <span class="s">"40"</span>, <span class="s">"green"</span>: <span class="s">"39"</span>, <span class="s">"blue"</span>: <span class="s">"41"</span>},
+    <span class="c">… its switches, UART, flash, USB port and PMODs …</span>
   },
   <span class="s">"variants"</span>: [ <span class="c">… how to program it …</span> ]
 }</div>
             <div class="becomes">becomes the design's ports</div>
             <div class="panel"><span class="k">module</span> main (
-  <span class="k">input</span>        sys_clk,   <span class="c">// 12 MHz</span>
+  <span class="k">input</span>        clk,       <span class="c">// 12 MHz</span>
   <span class="k">output</span> [2:0] rgb_led    <span class="c">// active low</span>
 );</div>
           </div>
