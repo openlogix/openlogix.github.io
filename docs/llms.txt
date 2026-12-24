@@ -9,7 +9,7 @@
 
 > Open Logix builds free, open source tools for FPGA design (MIT or Apache 2.0). Every tool runs on Logix Engine, an MCP server with the open source FPGA tools built in: it lints, builds, tests, simulates and programs FPGA boards. Each frontend, such as Logix IDE, has its own project model; when you work in a frontend's project, follow that frontend's guide below rather than Logix Engine's default project model.
 
-Products available now: Logix Engine, Logix IDE and Logix Catalog. Logix AI, Logix CLI, Logix VSCode, Logix Studio and Logix Remote are coming later and have no docs yet.
+Products available now: Logix Engine and Logix IDE, with Logix Catalog, the board data they use. Logix AI, Logix CLI, Logix VSCode, Logix Studio and Logix Remote are coming later and have no docs yet.
 
 ## Logix Engine
 
@@ -18,6 +18,7 @@ The MCP backend every Open Logix tool runs on. Requests are self-contained: they
 - [Tool API](https://www.openlogix.org/logix-engine/tool-api/): every tool, its inputs and results, recipes for frontend developers, and how to write testbenches
 - [Default project model](https://www.openlogix.org/logix-engine/tool-api/#default-project-model): for a project that has no model of its own
 - [Debugging with an AI agent](https://www.openlogix.org/logix-engine/debugging-with-ai/): watching and driving a design's nets while it runs on the board, what to look at first, and when to ask the person
+- [Scripting](https://www.openlogix.org/logix-engine/scripting/): using the engine from a script, with a small Python client
 - [Command line](https://www.openlogix.org/logix-engine/command-line/): launching the engine, its options and diagnostic settings
 - [Custom boards](https://www.openlogix.org/logix-engine/custom-boards/): adding a board that isn't one of the supported boards, a file in a custom boards folder sent as custom_boards_folder
 - [Tutorial](https://www.openlogix.org/logix-engine/tutorial/): installing the engine and connecting it to an AI agent, such as Google Antigravity or Claude Code
@@ -39,6 +40,7 @@ The open catalog of FPGA boards, one JSON file per board. Read board data throug
 
 - [Supported boards](https://www.openlogix.org/logix-catalog/boards/) and [supported FPGAs](https://www.openlogix.org/logix-catalog/fpgas/)
 - [Board model](https://www.openlogix.org/logix-catalog/model/): the board file format, for a project's own boards and for adding boards to the catalog
+- [Wizards](https://www.openlogix.org/logix-catalog/wizards/): ready-made modules, such as a PLL or a UART, made from the values you choose; list and run them with Logix Engine's `get_wizards` and `run_wizard` rather than writing such a module by hand
 
 ## Optional
 

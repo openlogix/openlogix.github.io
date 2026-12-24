@@ -17,7 +17,7 @@ The site is static HTML in [`docs/`](docs/), published with GitHub Pages: the ho
 
 ## Status
 
-Every Open Logix repo's workflows, by their latest run on `main` (the site, by its latest deploy): green is passing, red is broken. Each also runs daily, which catches a break from GitHub's runners or an upstream tool even when nothing changed.
+Every Open Logix repo's workflows, by their latest run on `main` (the site, by its latest deploy): green is passing, red is broken. Each but the site's also runs at least daily, which catches a break from GitHub's runners or an upstream tool even when nothing changed.
 
 | Repo | Workflows |
 | --- | --- |
