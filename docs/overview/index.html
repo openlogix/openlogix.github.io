@@ -20,7 +20,7 @@
   </nav>
 </header>
 
-<main style="--slides: '18'">   <!-- the total number of slides, shown as "n / 18": update it when adding or removing a slide -->
+<main style="--slides: '17'">   <!-- the total number of slides, shown as "n / 17": update it when adding or removing a slide -->
 
   <!-- Each slide: <div class="frame" id="..."><section class="slide"><div class="body">...</div></section></div> -->
 
@@ -70,7 +70,7 @@
           <div class="row core">
             <div class="box catalog"><img src="../brand/catalog.svg" alt=""><b>Logix Catalog</b><small>open, extensible board catalog</small></div>
             <div class="arrow" aria-hidden="true">→</div>
-            <div class="box engine"><img src="../brand/engine.svg" alt=""><b>Logix Engine</b><small>build · verify · simulate · program</small></div>
+            <div class="box engine"><img src="../brand/engine.svg" alt=""><b>Logix Engine</b><small>build · verify · simulate · program · debug</small></div>
             <div class="arrow" aria-hidden="true">→</div>
             <div class="box board"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="10" width="56" height="44" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="3"/><rect x="22" y="22" width="20" height="20" rx="3" fill="#0f766e"/><path d="M27 18v4M32 18v4M37 18v4M27 42v4M32 42v4M37 42v4M18 27h4M18 32h4M18 37h4M42 27h4M42 32h4M42 37h4" stroke="#0f766e" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="18" r="3" fill="#22c55e"/></svg><b>Your FPGA board</b><small>standard or custom</small></div>
             <div class="band api"><span><b>Open API</b> · MCP, from any language</span></div>
@@ -97,6 +97,7 @@
           <li><strong>Board resources:</strong> LEDs, buttons, clocks, UARTs, headers and more, mapped to FPGA pins.</li>
           <li><strong>Custom boards:</strong> users provide their own definitions, in the same format.</li>
           <li><strong>Source of truth:</strong> drives FPGA operations and code generation.</li>
+          <li><strong>Code Wizards:</strong> ready-made modules, such as a PLL or a UART, made from a few values.</li>
           <li><strong>Designed for partial information:</strong> boards start with what's known and grow over time.</li>
           <li><strong>Language independent:</strong> based on standard JSON.</li>
           <li><strong>Open data:</strong> free to use and copy; served to any tool through Logix Engine.</li>
@@ -191,7 +192,7 @@
           </div>
         </div>
         <ul>
-          <li><strong>Abstracts FPGA operations:</strong> build, verify, simulate and program the board.</li>
+          <li><strong>Abstracts FPGA operations:</strong> build, verify and simulate, program the board, and debug on it.</li>
           <li><strong>Manages its tools and catalog:</strong> no setup by the user.</li>
           <li><strong>Intuitive API:</strong> standard MCP over stdin/stdout.</li>
           <li><strong>Any language:</strong> a frontend launches it as a child process and calls its tools.</li>
@@ -238,7 +239,8 @@
         </div>
         <ul>
           <li><strong>A simple, minimalist IDE frontend:</strong> a few obvious actions, easy for beginners.</li>
-          <li><strong>The whole design cycle:</strong> edit, verify, build, test, simulate and run on the board.</li>
+          <li><strong>The whole design cycle:</strong> edit, verify, test, simulate, run on the board and debug there.</li>
+          <li><strong>Code Wizards:</strong> add ready-made modules, such as a PLL or a UART, to a design.</li>
           <li><strong>Simple installation:</strong> one download, no toolchain to set up.</li>
           <li><strong>Manages its dependencies:</strong> Logix Engine and the examples; the engine gets the FPGA tools and boards.</li>
           <li><strong>Simple projects:</strong> the sources and a small project file in a single directory.</li>
